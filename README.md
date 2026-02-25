@@ -1,5 +1,7 @@
 # Python Practice
 
-This is an ongoing repo with a collection of assignments that can be worked on to practice various python features. 
+This repository contains structured assignments designed to progressively build Python fundamentals through practical problem solving.
+
+Each assignment increases in complexity and focuses on specific core concepts.
 
 To see a complete list of assignments [check here](assignments/index.md)
