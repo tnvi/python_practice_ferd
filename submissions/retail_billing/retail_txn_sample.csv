@@ -1,0 +1,10 @@
+transaction_id,store_id,customer_id,product,category,price,quantity,date
+T1001,S001,C001,Laptop,Electronics,70000,1,01-02-2026
+T1001,S001,C001,Laptop,Electronics,700,1,01-02-2026
+T1002,S001,C002,mouse,Electronics,500,2,01-02-2026
+T1003,S002,C001,Keyboard,Electronics,1500,1,02-02-2026
+T1004,S002,C003,Coffee Maker      ,Home,3000,1,02-02-2026
+T1002,S001,C002,Mouse,Electronics,500,2,01-02-2026
+T1005,S003,C004,notebook     ,Stationery,200,5,03-02-2026
+T1006,S003,C006,      Notebook ,Stationery,200,5,03-02-2026
+T1005,S002,C003,Coffee Maker      ,Home,3000,-1,03-02-2026
